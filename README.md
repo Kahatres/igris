@@ -1,6 +1,6 @@
 # Igris
 
-Igris is a self-hosted, single-owner personal assistant for managing everyday life. It reads
+Igris is a single-owner personal assistant for managing everyday life. It reads
 the owner's Gmail, sorts every new mail and reports only what needs attention (security
 problems and tasks), drafts replies that are sent only after the owner approves the exact
 text, keeps a task calendar with reminders (including a class timetable imported from a list
